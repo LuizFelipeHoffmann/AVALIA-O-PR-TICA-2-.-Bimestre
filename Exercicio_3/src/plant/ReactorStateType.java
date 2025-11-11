@@ -1,0 +1,5 @@
+package plant;
+
+public enum ReactorStateType {
+    DESLIGADA, OPERACAO_NORMAL, ALERTA_AMARELO, ALERTA_VERMELHO, EMERGENCIA, MANUTENCAO
+}
